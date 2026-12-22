@@ -24,7 +24,7 @@ Al activar tu licencia Pro, desbloqueas el acceso completo a las herramientas av
 
 ## 📥 Descarga e Instalación
 
-1. Ve a la sección de [**Releases**](https://github.com) de este repositorio y descarga el instalador oficial:
+1. Ve a la sección de [**Releases**](https://github.com/carcamcruz26-dotcom/X360-GOD-STUDIO/releases/tag/v1.0.0) de este repositorio y descarga el instalador oficial:
    * `Instalar_X360_GOD_STUDIO_v1.0.0.exe` (141 MB)
 2. Ejecuta el instalador en tu PC con **Windows 10 u 11 (64 bits)**. *(Si Windows SmartScreen muestra una advertencia por ser una aplicación independiente, haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"**).*
 3. Sigue los pasos del asistente de instalación (disponible en **Español** e **Inglés**).
