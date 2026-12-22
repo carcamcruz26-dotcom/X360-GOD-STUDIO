@@ -10,7 +10,7 @@
 
 ## ✨ Características Principales
 
-### ⚡ Conversor ISO a GOD (Gratuito)
+### ⚡ Conversor ISO a GOD (Gratuito y con un solo clic)
 * **Conversión rápida y directa:** Transforma imágenes `.iso` de Xbox 360 al formato **Games on Demand (GOD)** listo para ejecutarse desde discos duros internos o memorias USB.
 * **Detección automática de Title ID:** Genera automáticamente la estructura de carpetas correspondiente (ej. `41560858`) para copiar y jugar sin pasos intermedios.
 * **Interfaz visual intuitiva:** Seguimiento de progreso en tiempo real y verificación al finalizar el proceso.
@@ -18,7 +18,7 @@
 ### 👑 Herramientas Exclusivas (Versión Pro)
 Al activar tu licencia Pro, desbloqueas el acceso completo a las herramientas avanzadas de la suite:
 * **💾 Gestor HDD FATX:** Explora, administra y transfiere juegos, perfiles o partidas directamente en unidades formateadas en sistema de archivos **FATX** (discos duros y SSD de Xbox 360) desde Windows.
-* **🎨 Temas XZP Aurora:** Visor y creador integrado para editar, personalizar y exportar temas en formato `.xzp` compatibles con **Aurora Dashboard** y **Freestyle Dash 3**.
+* **🎨 Temas XZP Aurora:** Visor y creador integrado para Ver, editar, personalizar y exportar temas en formato `.xzp` compatibles con **Aurora Dashboard** y **Freestyle Dash 3**.
 
 ---
 
