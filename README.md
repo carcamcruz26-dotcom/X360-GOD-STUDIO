@@ -57,4 +57,4 @@ La herramienta de conversión **ISO a GOD** es completamente gratuita y funciona
 ## 👨‍💻 Autor: ***Carlos Campos Cruz***
 
 Desarrollado por **Carlos Lab**  
-Contacto para compra [052 5627226848](carcamcruz26@gmail.com)
+Contacto para compra por $15 USD [052 5627226848](carcamcruz26@gmail.com)
